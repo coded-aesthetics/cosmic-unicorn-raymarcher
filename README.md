@@ -358,7 +358,7 @@ MIT License - feel free to use this code in your own projects!
 
 - **Pimoroni**: For the amazing Cosmic Unicorn hardware
 - **Ray Marching Community**: For SDF techniques and algorithms
-- **Íñigo Quílez**: For foundational SDF and ray marching research
+- **Inigo Quilez**: For foundational SDF and ray marching research
 
 ---
 
