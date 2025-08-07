@@ -2,6 +2,8 @@
 
 A real-time ray marching renderer that creates stunning 3D animations on the Pimoroni Cosmic Unicorn LED matrix.
 
+![ezgif-6a87ddae8c0d19.gif](bling/ezgif-6a87ddae8c0d19.gif)
+
 ## Overview
 
 This project implements a complete ray marching pipeline split between a PC pre-renderer and a Pico W player:
