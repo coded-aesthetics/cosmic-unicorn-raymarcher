@@ -41,7 +41,6 @@ pip install pygame  # For preview mode
 
 ### 1. Clone and Setup
 ```bash
-cd /Users/jan/dev
 git clone <repository-url> cosmic-unicorn-raymarcher
 cd cosmic-unicorn-raymarcher
 ```
@@ -97,7 +96,6 @@ Test the connection:
 
 1. **Generate frames first**:
    ```bash
-   cd /Users/jan/dev/cosmic-unicorn-raymarcher
    python render_pc.py --mode render --frames 60
    ```
 
