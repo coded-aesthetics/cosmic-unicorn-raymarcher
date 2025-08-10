@@ -1,6 +1,7 @@
 # Cosmic Unicorn Ray Marching Renderer
 
 A real-time ray marching renderer that creates stunning 3D animations on the Pimoroni Cosmic Unicorn LED matrix.
+Blog post: [https://www.coded-aesthetics.com/posts/ray-marching-cosmic-unicorn/](https://www.coded-aesthetics.com/posts/ray-marching-cosmic-unicorn/)
 
 ![ezgif-6a87ddae8c0d19.gif](bling/ezgif-6a87ddae8c0d19.gif)
 
